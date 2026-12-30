@@ -1,4 +1,4 @@
-/* NextPlay waitlist: signup form handling.
+/* Unearthed waitlist: signup form handling.
 
    Signups go to MailerLite using the address from your embedded form's code.
    Each signup type below points at one MailerLite form, and each MailerLite form
@@ -90,19 +90,5 @@ var FORM_ENDPOINTS = {
   var forms = document.querySelectorAll("form[data-signup]");
   for (var i = 0; i < forms.length; i++) {
     forms[i].addEventListener("submit", handleSubmit);
-  }
-})();
-
-/* Developer page: if the submission form link hasn't been added yet,
-   show "Submissions open soon" instead of a broken button. */
-(function () {
-  var link = document.querySelector("[data-submit-link]");
-  if (!link) return;
-  var href = link.getAttribute("href") || "";
-  if (href.indexOf("REPLACE_WITH") === 0 || href === "#" || href === "") {
-    var box = document.querySelector("[data-submit-box]");
-    var soon = document.querySelector("[data-submit-soon]");
-    if (box) box.hidden = true;
-    if (soon) soon.hidden = false;
   }
 })();
