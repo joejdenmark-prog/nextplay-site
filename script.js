@@ -2,17 +2,16 @@
 
    Signups go to MailerLite using the address from your embedded form's code.
    Each signup type below points at one MailerLite form, and each MailerLite form
-   adds people to one group. Right now every type uses the same form (account 2894391). To split
-   people into groups, make one MailerLite form per group, copy each form's
-   "subscribe" address (the action="..." in its embed code), and paste it next to
-   the matching type below.
+   adds people to one group. Creators, developers and founding signups each use their own MailerLite form
+   (account 2894391), and each form adds people to one group. To change where a
+   type goes, replace the form number in its address below.
 
    Types: dev, creator, both are the three choices on the top form.
           founding-developer and founding-creator are the two founding forms.
 */
 var CREATORS_FORM = "https://assets.mailerlite.com/jsonp/2894391/forms/208326841025431229/subscribe";
-var DEVELOPERS_FORM = "https://assets.mailerlite.com/jsonp/2894391/forms/208326841025431229/subscribe";
-var FOUNDING_FORM = "https://assets.mailerlite.com/jsonp/2894391/forms/208326841025431229/subscribe";
+var DEVELOPERS_FORM = "https://assets.mailerlite.com/jsonp/2894391/forms/208405149852370051/subscribe";
+var FOUNDING_FORM = "https://assets.mailerlite.com/jsonp/2894391/forms/208405185831110535/subscribe";
 var DEFAULT_FORM = CREATORS_FORM;
 
 var FORM_ENDPOINTS = {
