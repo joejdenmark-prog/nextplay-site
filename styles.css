@@ -505,3 +505,49 @@ h1 {
 .brand .badge {
   margin-left: 14px;
 }
+
+/* Game name field (shown for developers) */
+
+.game-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.game-field label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.game-field input {
+  width: 100%;
+  height: 54px;
+  padding: 0 16px;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 16px;
+}
+
+.founding-band .roles legend,
+.founding-band .game-field label {
+  color: var(--on-dark);
+}
+
+.founding-band .pill span {
+  border-color: var(--on-dark);
+}
+
+.founding-band .pill input:checked + span {
+  background: var(--on-dark);
+  color: var(--ink);
+}
+
+.founding-band .pill input:focus-visible + span {
+  outline-color: var(--on-dark);
+}
+
+.founding-band .game-field input {
+  border-color: var(--on-dark);
+}

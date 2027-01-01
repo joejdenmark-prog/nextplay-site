@@ -44,6 +44,11 @@
               <label class="pill"><input type="radio" name="role" value="both"><span>Both</span></label>
             </div>
           </fieldset>
+          <div class="game-field" hidden>
+            <label for="game-hero">Your game (or games)</label>
+            <input id="game-hero" name="game_name" type="text" autocomplete="off" placeholder="e.g. Hollow Depths" disabled>
+            <p class="fine">Used to check that you're a developer. If you have more than one game, list them with commas.</p>
+          </div>
           <div class="row">
             <label class="sr-only" for="email-hero">Email address</label>
             <input id="email-hero" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
@@ -89,16 +94,28 @@
   <div class="founding-band" id="founding">
     <section class="wrap founding" aria-labelledby="founding-title">
       <div class="founding-copy">
-        <p class="eyebrow">Founding creators</p>
+        <p class="eyebrow">Founding members</p>
         <h2 id="founding-title">The first small group on the app starts first.</h2>
         <p>We're inviting a small number of indie devs and clip creators before launch. You get early access, a founding badge, and a direct line to the two people building it.</p>
       </div>
       <div class="founding-signup">
-        <form class="form" data-signup>
+        <form class="form" data-signup data-kind="founding">
           <input type="hidden" name="page" value="players">
           <input type="hidden" name="source" value="founding">
-          <input type="hidden" name="role" value="founding-creator">
           <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+          <fieldset class="roles">
+            <legend>I'm a</legend>
+            <div class="pills">
+              <label class="pill"><input type="radio" name="role" value="creator" checked><span>Player / clip creator</span></label>
+              <label class="pill"><input type="radio" name="role" value="dev"><span>Game developer</span></label>
+              <label class="pill"><input type="radio" name="role" value="both"><span>Both</span></label>
+            </div>
+          </fieldset>
+          <div class="game-field" hidden>
+            <label for="game-founding">Your game (or games)</label>
+            <input id="game-founding" name="game_name" type="text" autocomplete="off" placeholder="e.g. Hollow Depths" disabled>
+            <p class="fine">Used to check that you're a developer. If you have more than one game, list them with commas.</p>
+          </div>
           <div class="row">
             <label class="sr-only" for="email-founding">Email address</label>
             <input id="email-founding" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
